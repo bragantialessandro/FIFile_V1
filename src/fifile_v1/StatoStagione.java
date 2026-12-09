@@ -16,5 +16,4 @@ public class StatoStagione {
     public Partita ultimaPartita;
     public ArrayList<Squadra> classifica = new ArrayList<>();
     public ArrayList<Partita> calendario = new ArrayList<>();
-    public ArrayList<Marcatore> marcatori = new ArrayList<>();
 }
