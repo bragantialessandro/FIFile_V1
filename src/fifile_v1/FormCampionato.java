@@ -29,7 +29,7 @@ public class FormCampionato extends javax.swing.JFrame {
         initComponents();
         impostaFinestra();
         cmbSquadre.removeAllItems();
-
+        caricaCalendarioAutomatico();
         String[] titoliClassifica = {"Pos", "Squadra", "Pt", "G", "V", "N", "P", "GF", "GS"};
         tblClassifica.setModel(new DefaultTableModel(new Object[][]{}, titoliClassifica));
         coloraRigheClassifica();
@@ -54,15 +54,12 @@ public class FormCampionato extends javax.swing.JFrame {
         cmbSquadre = new javax.swing.JComboBox<>();
         btnInizia = new javax.swing.JButton();
         btnProssimaPartita = new javax.swing.JButton();
-        btnCaricaPercorso = new javax.swing.JButton();
+        btnCaricaFile = new javax.swing.JButton();
         btnSalvaPercorso = new javax.swing.JButton();
         lblLogoSquadraScelta = new javax.swing.JLabel();
         jPanel3 = new javax.swing.JPanel();
         jScrollPane2 = new javax.swing.JScrollPane();
         tblClassifica = new javax.swing.JTable();
-        pnlStatisticheMarcatori = new javax.swing.JPanel();
-        jScrollPane1 = new javax.swing.JScrollPane();
-        tblMarcatori = new javax.swing.JTable();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
@@ -132,8 +129,8 @@ public class FormCampionato extends javax.swing.JFrame {
         btnProssimaPartita.setName("btnProssimaPartita"); // NOI18N
         btnProssimaPartita.addActionListener(this::btnProssimaPartitaActionPerformed);
 
-        btnCaricaPercorso.setText("caricaPercorso");
-        btnCaricaPercorso.addActionListener(this::btnCaricaPercorsoActionPerformed);
+        btnCaricaFile.setText("carica file");
+        btnCaricaFile.addActionListener(this::btnCaricaFileActionPerformed);
 
         btnSalvaPercorso.setText("salva percorso");
         btnSalvaPercorso.addActionListener(this::btnSalvaPercorsoActionPerformed);
@@ -149,11 +146,11 @@ public class FormCampionato extends javax.swing.JFrame {
                 .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addComponent(cmbSquadre, 0, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                     .addGroup(jPanel2Layout.createSequentialGroup()
-                        .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
                             .addComponent(btnInizia)
-                            .addComponent(btnCaricaPercorso)
-                            .addComponent(btnSalvaPercorso)
-                            .addComponent(btnProssimaPartita))
+                            .addComponent(btnProssimaPartita, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                            .addComponent(btnCaricaFile, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                            .addComponent(btnSalvaPercorso, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                         .addComponent(lblLogoSquadraScelta, javax.swing.GroupLayout.PREFERRED_SIZE, 107, javax.swing.GroupLayout.PREFERRED_SIZE)))
                 .addContainerGap())
@@ -170,7 +167,7 @@ public class FormCampionato extends javax.swing.JFrame {
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                         .addComponent(btnProssimaPartita)
                         .addGap(12, 12, 12)
-                        .addComponent(btnCaricaPercorso)
+                        .addComponent(btnCaricaFile)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                         .addComponent(btnSalvaPercorso))
                     .addComponent(lblLogoSquadraScelta, javax.swing.GroupLayout.PREFERRED_SIZE, 107, javax.swing.GroupLayout.PREFERRED_SIZE))
@@ -197,65 +194,28 @@ public class FormCampionato extends javax.swing.JFrame {
         jPanel3.setLayout(jPanel3Layout);
         jPanel3Layout.setHorizontalGroup(
             jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel3Layout.createSequentialGroup()
-                .addContainerGap()
-                .addComponent(jScrollPane2)
-                .addContainerGap())
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel3Layout.createSequentialGroup()
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addComponent(jScrollPane2, javax.swing.GroupLayout.PREFERRED_SIZE, 787, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(165, 165, 165))
         );
         jPanel3Layout.setVerticalGroup(
             jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel3Layout.createSequentialGroup()
                 .addContainerGap()
-                .addComponent(jScrollPane2, javax.swing.GroupLayout.PREFERRED_SIZE, 0, Short.MAX_VALUE)
+                .addComponent(jScrollPane2, javax.swing.GroupLayout.DEFAULT_SIZE, 342, Short.MAX_VALUE)
                 .addContainerGap())
-        );
-
-        pnlStatisticheMarcatori.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(102, 102, 102)));
-
-        tblMarcatori.setModel(new javax.swing.table.DefaultTableModel(
-            new Object [][] {
-                {null, null, null, null},
-                {null, null, null, null},
-                {null, null, null, null},
-                {null, null, null, null}
-            },
-            new String [] {
-                "Title 1", "Title 2", "Title 3", "Title 4"
-            }
-        ));
-        jScrollPane1.setViewportView(tblMarcatori);
-
-        javax.swing.GroupLayout pnlStatisticheMarcatoriLayout = new javax.swing.GroupLayout(pnlStatisticheMarcatori);
-        pnlStatisticheMarcatori.setLayout(pnlStatisticheMarcatoriLayout);
-        pnlStatisticheMarcatoriLayout.setHorizontalGroup(
-            pnlStatisticheMarcatoriLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(pnlStatisticheMarcatoriLayout.createSequentialGroup()
-                .addContainerGap()
-                .addComponent(jScrollPane1, javax.swing.GroupLayout.DEFAULT_SIZE, 383, Short.MAX_VALUE)
-                .addContainerGap())
-        );
-        pnlStatisticheMarcatoriLayout.setVerticalGroup(
-            pnlStatisticheMarcatoriLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(pnlStatisticheMarcatoriLayout.createSequentialGroup()
-                .addContainerGap()
-                .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 342, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addComponent(jPanel3, javax.swing.GroupLayout.PREFERRED_SIZE, 0, Short.MAX_VALUE)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(jPanel2, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                    .addGroup(layout.createSequentialGroup()
-                        .addComponent(pnlStatisticheMarcatori, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(0, 0, Short.MAX_VALUE)))
+                .addComponent(jPanel2, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                    .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jPanel3, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)))
+                .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -264,10 +224,8 @@ public class FormCampionato extends javax.swing.JFrame {
                     .addComponent(jPanel2, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                     .addComponent(jPanel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
                 .addGap(18, 18, 18)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                    .addComponent(pnlStatisticheMarcatori, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                    .addComponent(jPanel3, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
-                .addGap(0, 123, Short.MAX_VALUE))
+                .addComponent(jPanel3, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(0, 18, Short.MAX_VALUE))
         );
 
         pack();
@@ -285,9 +243,9 @@ public class FormCampionato extends javax.swing.JFrame {
         salvaFile();
     }//GEN-LAST:event_btnSalvaPercorsoActionPerformed
 
-    private void btnCaricaPercorsoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnCaricaPercorsoActionPerformed
+    private void btnCaricaFileActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnCaricaFileActionPerformed
         caricaFileJson();
-    }//GEN-LAST:event_btnCaricaPercorsoActionPerformed
+    }//GEN-LAST:event_btnCaricaFileActionPerformed
 
     private void cmbSquadreActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_cmbSquadreActionPerformed
         if (stagione != null && cmbSquadre.getSelectedItem() != null) {
@@ -298,66 +256,87 @@ public class FormCampionato extends javax.swing.JFrame {
         }
     }//GEN-LAST:event_cmbSquadreActionPerformed
 //METODI
+    // =========================================================================
+    // GESTIONE FINESTRA E CARICAMENTO / SALVATAGGIO JSON (GSON)
+    // =========================================================================
 
     private void impostaFinestra() {
-        this.setResizable(false);       // Impedisce di allargare o deformare la finestra
-        this.setLocationRelativeTo(null); // Centra il form al centro dello schermo
+        this.setResizable(false);
+        this.setLocationRelativeTo(null);
+    }
+private void caricaCalendarioAutomatico() {
+    File fileCalendario = new File("Calendario.json");
+    if (fileCalendario.exists()) {
+        deserializzaCalendario(fileCalendario.getPath());
+    }
+}
+   private void caricaFileJson() {
+    JFileChooser finestraFile = new JFileChooser(new File("."));
+    finestraFile.setDialogTitle("Seleziona il file JSON delle SQUADRE");
+
+    if (finestraFile.showOpenDialog(this) != JFileChooser.APPROVE_OPTION) return;
+    deserializzaSquadre(finestraFile.getSelectedFile().getAbsolutePath());
+
+    if (stagione.calendario.isEmpty()) {
+        caricaCalendarioAutomatico();
     }
 
-    private void caricaFileJson() {
-        JFileChooser finestraFile = new JFileChooser(new File("."));
+    azzeraCampionato();
+    popolaTendinaSquadre();
+    lblRisultatoCasa.setText("0");
+    lblRisultatoOspiti.setText("0");
+    aggiornaSchermo();
+}
 
-        // 1. Scelta e deserializzazione file Squadre.json
-        finestraFile.setDialogTitle("1. Seleziona il file JSON delle SQUADRE");
-        if (finestraFile.showOpenDialog(this) == JFileChooser.APPROVE_OPTION) {
-            deserializzaSquadreDaJson(finestraFile.getSelectedFile().getAbsolutePath());
-        } else {
-            return;
-        }
-
-        // 2. Scelta e deserializzazione file Calendario.json
-        finestraFile.setDialogTitle("2. Seleziona il file JSON del CALENDARIO");
-        if (finestraFile.showOpenDialog(this) == JFileChooser.APPROVE_OPTION) {
-            deserializzaCalendarioDaJson(finestraFile.getSelectedFile().getAbsolutePath());
-        } else {
-            return;
-        }
-
-        azzeraCampionato();
-        popolaTendinaSquadre();
-        lblRisultatoCasa.setText("0");
-        lblRisultatoOspiti.setText("0");
-        aggiornaSchermo();
-        JOptionPane.showMessageDialog(this, "Squadre e Calendario JSON caricati con successo!");
-    }
-
-    private void deserializzaSquadreDaJson(String percorsoFile) {
+    private void deserializzaSquadre(String percorso) {
         try {
-            String contenuto = new String(Files.readAllBytes(Paths.get(percorsoFile)));
-            Squadra[] arraySquadre = gson.fromJson(contenuto, Squadra[].class);
+            String json = new String(Files.readAllBytes(Paths.get(percorso)));
+            Squadra[] squadre = gson.fromJson(json, Squadra[].class);
 
             stagione.classifica.clear();
-            if (arraySquadre != null) {
-                stagione.classifica.addAll(Arrays.asList(arraySquadre));
+            if (squadre != null) {
+                stagione.classifica.addAll(Arrays.asList(squadre));
             }
         } catch (Exception e) {
-            JOptionPane.showMessageDialog(this, "Errore lettura JSON Squadre: " + e.getMessage());
+            JOptionPane.showMessageDialog(this, "Errore lettura Squadre: " + e.getMessage());
         }
     }
 
-    private void deserializzaCalendarioDaJson(String percorsoFile) {
+    private void deserializzaCalendario(String percorso) {
         try {
-            String contenuto = new String(Files.readAllBytes(Paths.get(percorsoFile)));
-            Partita[] arrayPartite = gson.fromJson(contenuto, Partita[].class);
+            String json = new String(Files.readAllBytes(Paths.get(percorso)));
+            Partita[] partite = gson.fromJson(json, Partita[].class);
 
             stagione.calendario.clear();
-            if (arrayPartite != null) {
-                stagione.calendario.addAll(Arrays.asList(arrayPartite));
+            if (partite != null) {
+                stagione.calendario.addAll(Arrays.asList(partite));
             }
         } catch (Exception e) {
-            JOptionPane.showMessageDialog(this, "Errore lettura JSON Calendario: " + e.getMessage());
+            JOptionPane.showMessageDialog(this, "Errore lettura Calendario: " + e.getMessage());
         }
     }
+
+    private void salvaFile() {
+        JFileChooser finestraFile = new JFileChooser(new File("."));
+        if (finestraFile.showSaveDialog(this) == JFileChooser.APPROVE_OPTION) {
+            String percorso = finestraFile.getSelectedFile().getAbsolutePath();
+            if (!percorso.endsWith(".json")) {
+                percorso += ".json";
+            }
+            try {
+                // Serializzazione dell'intero oggetto StatoStagione in JSON
+                String json = gson.toJson(stagione);
+                Files.write(Paths.get(percorso), json.getBytes());
+                JOptionPane.showMessageDialog(this, "Stagione salvata in:\n" + percorso);
+            } catch (Exception e) {
+                JOptionPane.showMessageDialog(this, "Errore salvataggio: " + e.getMessage());
+            }
+        }
+    }
+
+    // =========================================================================
+    // GESTIONE SQUADRA SCELTA E RESET
+    // =========================================================================
 
     private void popolaTendinaSquadre() {
         cmbSquadre.removeAllItems();
@@ -383,10 +362,11 @@ public class FormCampionato extends javax.swing.JFrame {
 
     private void resettaCampionato() {
         if (stagione.classifica.isEmpty()) {
-            JOptionPane.showMessageDialog(this, "Carica prima i file JSON tramite il pulsante 'caricaPercorso'!");
+            JOptionPane.showMessageDialog(this, "Carica prima i file JSON!");
             return;
         }
-        String squadraPrecedente = (cmbSquadre.getSelectedItem() != null) ? cmbSquadre.getSelectedItem().toString() : null;
+        String squadraPrecedente = (cmbSquadre.getSelectedItem() != null) 
+                ? cmbSquadre.getSelectedItem().toString() : null;
 
         azzeraCampionato();
         popolaTendinaSquadre();
@@ -413,94 +393,65 @@ public class FormCampionato extends javax.swing.JFrame {
         calcolaClassifica();
     }
 
+    // =========================================================================
+    // SIMULAZIONE CAMPIONATO E CLASSIFICA
+    // =========================================================================
+
     private void giocaProssima() {
-        if (stagione.calendario.isEmpty()) {
-            JOptionPane.showMessageDialog(this, "Carica prima i file JSON delle Squadre e del Calendario!");
-            return;
-        }
-        if (cmbSquadre.getSelectedItem() == null) {
+        if (stagione.calendario.isEmpty() || cmbSquadre.getSelectedItem() == null) {
+            JOptionPane.showMessageDialog(this, "Carica prima Squadre e Calendario!");
             return;
         }
 
-        String squadraScelta = cmbSquadre.getSelectedItem().toString();
-        impostaSquadraScelta(squadraScelta);
-
+        impostaSquadraScelta(cmbSquadre.getSelectedItem().toString());
         simulaGiornata();
         aggiornaSchermo();
-
-        boolean finito = true;
-        for (Partita p : stagione.calendario) {
-            if (!p.giocata) {
-                finito = false;
-                break;
-            }
-        }
-
-        if (finito) {
-            int pos = cercaPosizione(squadraScelta);
-            int tot = stagione.classifica.size();
-            String verdetto;
-            if (pos == 1) {
-                verdetto = "CAMPIONE E PROMOSSA IN ECCELLENZA!";
-            } else if (pos >= 2 && pos <= 4) {
-                verdetto = "QUALIFICATA AI PLAYOFF!";
-            } else if (pos == tot) {
-                verdetto = "RETROCESSA DIRETTAMENTE!";
-            } else if (pos >= tot - 3) {
-                verdetto = "AI PLAYOUT PER NON RETROCEDERE!";
-            } else {
-                verdetto = "SALVEZZA TRANQUILLA A METÀ CLASSIFICA.";
-            }
-
-            JOptionPane.showMessageDialog(this,
-                    "Campionato finito!\n" + squadraScelta + " ha chiuso al " + pos + "° posto.\nVerdetto: " + verdetto);
-        }
     }
 
     private void simulaGiornata() {
-        boolean trovata = false;
-        String numeroGiornata = String.valueOf(stagione.giornataAttuale);
+        boolean giornataGiocata = false;
+        String numGiornata = String.valueOf(stagione.giornataAttuale).trim();
 
         for (Partita p : stagione.calendario) {
-            if (!p.giocata && numeroGiornata.equals(p.giornata)) {
+            if (!p.giocata && numGiornata.equals(String.valueOf(p.giornata).trim())) {
                 Squadra casa = cercaSquadra(p.idCasa, p.squadraCasa);
                 Squadra ospite = cercaSquadra(p.idOspite, p.squadraOspite);
-                int fCasa = (casa != null) ? casa.forza : 75;
-                int fOspite = (ospite != null) ? ospite.forza : 75;
 
-                p.golCasa = calcolaGolConForza(fCasa, fOspite, true);
-                p.golOspite = calcolaGolConForza(fOspite, fCasa, false);
+                int fCasa = (casa != null && casa.forza > 0) ? casa.forza : 75;
+                int fOspite = (ospite != null && ospite.forza > 0) ? ospite.forza : 75;
+
+                p.golCasa = calcolaGol(fCasa, fOspite, true);
+                p.golOspite = calcolaGol(fOspite, fCasa, false);
                 p.giocata = true;
-                trovata = true;
+                giornataGiocata = true;
 
-                if (stagione.nomeSquadraScelta != null) {
-                    if (stagione.nomeSquadraScelta.equals(p.squadraCasa) || stagione.nomeSquadraScelta.equals(p.squadraOspite)) {
-                        stagione.ultimaPartita = p;
-                    }
+                if (p.squadraCasa.equals(stagione.nomeSquadraScelta) || p.squadraOspite.equals(stagione.nomeSquadraScelta)) {
+                    stagione.ultimaPartita = p;
                 }
             }
         }
 
-        if (trovata) {
+        if (giornataGiocata) {
             stagione.giornataAttuale++;
+            calcolaClassifica();
+            if (stagione.giornataAttuale > 30) {
+                gestisciFineCampionato();
+            }
+        } else {
+            gestisciFineCampionato();
         }
     }
 
     private void calcolaClassifica() {
         for (Squadra s : stagione.classifica) {
-            s.punti = 0;
-            s.giocate = 0;
-            s.vinte = 0;
-            s.pareggiate = 0;
-            s.perse = 0;
-            s.golFatti = 0;
-            s.golSubiti = 0;
+            s.punti = s.giocate = s.vinte = s.pareggiate = s.perse = s.golFatti = s.golSubiti = 0;
         }
 
         for (Partita p : stagione.calendario) {
             if (p.giocata && p.golCasa != null && p.golOspite != null) {
                 Squadra casa = cercaSquadra(p.idCasa, p.squadraCasa);
                 Squadra ospite = cercaSquadra(p.idOspite, p.squadraOspite);
+
                 if (casa != null && ospite != null) {
                     casa.giocate++;
                     ospite.giocate++;
@@ -518,8 +469,8 @@ public class FormCampionato extends javax.swing.JFrame {
                         ospite.vinte++;
                         casa.perse++;
                     } else {
-                        casa.punti += 1;
-                        ospite.punti += 1;
+                        casa.punti++;
+                        ospite.punti++;
                         casa.pareggiate++;
                         ospite.pareggiate++;
                     }
@@ -527,79 +478,154 @@ public class FormCampionato extends javax.swing.JFrame {
             }
         }
 
-        int totale = stagione.classifica.size();
-        for (int i = 0; i < totale - 1; i++) {
-            for (int j = 0; j < totale - i - 1; j++) {
-                Squadra prima = stagione.classifica.get(j);
-                Squadra seconda = stagione.classifica.get(j + 1);
-                int drPrima = prima.golFatti - prima.golSubiti;
-                int drSeconda = seconda.golFatti - seconda.golSubiti;
+        // Ordinamento classifica per Punti e Differenza Reti
+        int n = stagione.classifica.size();
+        for (int i = 0; i < n - 1; i++) {
+            for (int j = 0; j < n - i - 1; j++) {
+                Squadra a = stagione.classifica.get(j);
+                Squadra b = stagione.classifica.get(j + 1);
+                int drA = a.golFatti - a.golSubiti;
+                int drB = b.golFatti - b.golSubiti;
 
-                if (prima.punti < seconda.punti || (prima.punti == seconda.punti && drPrima < drSeconda)) {
-                    stagione.classifica.set(j, seconda);
-                    stagione.classifica.set(j + 1, prima);
+                if (a.punti < b.punti || (a.punti == b.punti && drA < drB)) {
+                    stagione.classifica.set(j, b);
+                    stagione.classifica.set(j + 1, a);
                 }
             }
         }
     }
 
-    private int calcolaGolConForza(int forzaAttacco, int forzaDifesa, boolean inCasa) {
-        int base = random.nextInt(3);
-        int differenza = (forzaAttacco - forzaDifesa) + (inCasa ? 4 : 0);
-        if (differenza > 8 && random.nextInt(100) < 45) {
-            base++;
-        }
-        if (differenza > 15 && random.nextInt(100) < 30) {
-            base++;
-        }
-        if (differenza < -10 && base > 0 && random.nextInt(100) < 40) {
-            base--;
-        }
-        return base;
+    private int calcolaGol(int forzaAttacco, int forzaDifesa, boolean inCasa) {
+        int gol = random.nextInt(3);
+        int diff = (forzaAttacco - forzaDifesa) + (inCasa ? 4 : 0);
+        if (diff > 8 && random.nextInt(100) < 45) gol++;
+        if (diff > 15 && random.nextInt(100) < 30) gol++;
+        if (diff < -10 && gol > 0 && random.nextInt(100) < 40) gol--;
+        return gol;
     }
 
-    private Squadra cercaSquadra(String idCercato, String nomeCercato) {
+    private Squadra cercaSquadra(String id, String nome) {
         for (Squadra s : stagione.classifica) {
-            if (idCercato != null && s.id != null && s.id.equals(idCercato)) {
-                return s;
-            }
-            if (nomeCercato != null && s.nome != null && s.nome.equals(nomeCercato)) {
-                return s;
-            }
+            if (id != null && id.equals(s.id)) return s;
+            if (nome != null && nome.equals(s.nome)) return s;
         }
         return null;
     }
 
-    private void salvaFile() {
-        JFileChooser finestraFile = new JFileChooser(new File("."));
-        if (finestraFile.showSaveDialog(this) == JFileChooser.APPROVE_OPTION) {
-            String percorso = finestraFile.getSelectedFile().getAbsolutePath();
-            if (!percorso.endsWith(".json")) {
-                percorso = percorso + ".json";
+    private int cercaPosizione(String nomeSquadra) {
+        for (int i = 0; i < stagione.classifica.size(); i++) {
+            if (stagione.classifica.get(i).nome.equals(nomeSquadra)) {
+                return i + 1;
             }
-            try {
-                Files.write(Paths.get(percorso), gson.toJson(stagione).getBytes());
-                JOptionPane.showMessageDialog(this, "Stagione serializzata e salvata in:\n" + percorso);
-            } catch (Exception e) {
-                JOptionPane.showMessageDialog(this, "Errore durante il salvataggio: " + e.getMessage());
-            }
+        }
+        return -1;
+    }
+
+    // =========================================================================
+    // FINE CAMPIONATO: SWITCH-CASE PER PLAYOFF E PLAYOUT
+    // =========================================================================
+
+    private void gestisciFineCampionato() {
+        if (stagione.classifica.size() < 16) return;
+
+        int posizione = cercaPosizione(stagione.nomeSquadraScelta);
+
+        switch (posizione) {
+            case 1:
+                JOptionPane.showMessageDialog(this, 
+                    "🏆 CAMPIONE! " + stagione.nomeSquadraScelta + " è promossa direttamente!");
+                break;
+
+            case 2:
+            case 3:
+            case 4:
+            case 5:
+                JOptionPane.showMessageDialog(this, 
+                    "🔥 PLAYOFF! " + stagione.nomeSquadraScelta + " (" + posizione + "° posto) accede ai Playoff!");
+                simulaPlayoff();
+                break;
+
+            case 13:
+            case 14:
+            case 15:
+                JOptionPane.showMessageDialog(this, 
+                    "⚠️ PLAYOUT! " + stagione.nomeSquadraScelta + " (" + posizione + "° posto) va ai Playout!");
+                simulaPlayout();
+                break;
+
+            case 16:
+                JOptionPane.showMessageDialog(this, 
+                    "⬇️ RETROCESSA! " + stagione.nomeSquadraScelta + " chiude ultima ed è retrocessa.");
+                break;
+
+            default:
+                JOptionPane.showMessageDialog(this, 
+                    "✅ SALVEZZA! " + stagione.nomeSquadraScelta + " chiude al " + posizione + "° posto.");
+                break;
         }
     }
 
+    private void simulaPlayoff() {
+        Squadra seconda = stagione.classifica.get(1);
+        Squadra terza   = stagione.classifica.get(2);
+        Squadra quarta  = stagione.classifica.get(3);
+        Squadra quinta  = stagione.classifica.get(4);
+
+        Squadra vincenteSemi1 = giocaSfidaSecca("Semifinale Playoff (2ª vs 5ª)", seconda, quinta);
+        Squadra vincenteSemi2 = giocaSfidaSecca("Semifinale Playoff (3ª vs 4ª)", terza, quarta);
+
+        Squadra casaFinale = (stagione.classifica.indexOf(vincenteSemi1) < stagione.classifica.indexOf(vincenteSemi2))
+                ? vincenteSemi1 : vincenteSemi2;
+        Squadra ospiteFinale = (casaFinale == vincenteSemi1) ? vincenteSemi2 : vincenteSemi1;
+
+        Squadra campionePlayoff = giocaSfidaSecca("FINALE PLAYOFF", casaFinale, ospiteFinale);
+        JOptionPane.showMessageDialog(this, "🎉 Vincitore Playoff: " + campionePlayoff.nome + "!");
+    }
+
+    private void simulaPlayout() {
+        Squadra tredicesima     = stagione.classifica.get(12);
+        Squadra quattordicesima = stagione.classifica.get(13);
+        Squadra quindicesima    = stagione.classifica.get(14);
+
+        Squadra salvaTurno1 = giocaSfidaSecca("Turno 1 Playout (14ª vs 15ª)", quattordicesima, quindicesima);
+        Squadra salvaFinale = giocaSfidaSecca("FINALE PLAYOUT (13ª vs vincente)", tredicesima, salvaTurno1);
+        JOptionPane.showMessageDialog(this, "✅ Salva ai Playout: " + salvaFinale.nome + "!");
+    }
+
+    private Squadra giocaSfidaSecca(String titolo, Squadra casa, Squadra ospite) {
+        int golCasa = calcolaGol(casa.forza > 0 ? casa.forza : 75, ospite.forza > 0 ? ospite.forza : 75, true);
+        int golOspite = calcolaGol(ospite.forza > 0 ? ospite.forza : 75, casa.forza > 0 ? casa.forza : 75, false);
+
+        if (casa.nome.equals(stagione.nomeSquadraScelta) || ospite.nome.equals(stagione.nomeSquadraScelta)) {
+            lblRisultatoCasa.setText(String.valueOf(golCasa));
+            lblRisultatoOspiti.setText(String.valueOf(golOspite));
+            mostraStemma(casa.nome, lblLogoCasa);
+            mostraStemma(ospite.nome, lblLogoOspiti);
+        }
+
+        // In caso di pareggio passa chi è meglio piazzata in classifica (squadra di casa)
+        Squadra vincente = (golCasa >= golOspite) ? casa : ospite;
+        JOptionPane.showMessageDialog(this,
+                titolo + "\n" + casa.nome + " " + golCasa + " - " + golOspite + " " + ospite.nome +
+                "\nPassa: " + vincente.nome);
+        return vincente;
+    }
+
+    // =========================================================================
+    // GRAFICA: AGGIORNAMENTO TABELLA, COLORI E STEMMI
+    // =========================================================================
+
     private void aggiornaSchermo() {
-        DefaultTableModel tabellaClassifica = (DefaultTableModel) tblClassifica.getModel();
-        tabellaClassifica.setRowCount(0);
+        DefaultTableModel modello = (DefaultTableModel) tblClassifica.getModel();
+        modello.setRowCount(0);
 
         for (int i = 0; i < stagione.classifica.size(); i++) {
             Squadra s = stagione.classifica.get(i);
-            String nomeVisualizzato = s.nome;
-            if (stagione.nomeSquadraScelta != null && s.nome.equals(stagione.nomeSquadraScelta)) {
-                nomeVisualizzato = "➤ " + s.nome.toUpperCase();
-            }
-            Object[] riga = {
-                (i + 1) + "°", nomeVisualizzato, s.punti, s.giocate, s.vinte, s.pareggiate, s.perse, s.golFatti, s.golSubiti
-            };
-            tabellaClassifica.addRow(riga);
+            String nome = s.nome.equals(stagione.nomeSquadraScelta) ? "➤ " + s.nome.toUpperCase() : s.nome;
+
+            modello.addRow(new Object[]{
+                (i + 1) + "°", nome, s.punti, s.giocate, s.vinte, s.pareggiate, s.perse, s.golFatti, s.golSubiti
+            });
         }
 
         if (stagione.ultimaPartita != null) {
@@ -609,28 +635,26 @@ public class FormCampionato extends javax.swing.JFrame {
             mostraStemma(p.squadraCasa, lblLogoCasa);
             mostraStemma(p.squadraOspite, lblLogoOspiti);
         }
-
     }
 
     private void coloraRigheClassifica() {
         tblClassifica.setDefaultRenderer(Object.class, new DefaultTableCellRenderer() {
             @Override
-            public Component getTableCellRendererComponent(
-                    JTable table, Object value, boolean isSelected, boolean hasFocus, int row, int column) {
+            public Component getTableCellRendererComponent(JTable table, Object value, boolean isSelected, boolean hasFocus, int row, int column) {
                 Component cella = super.getTableCellRendererComponent(table, value, isSelected, hasFocus, row, column);
-                int totaleSquadre = table.getRowCount();
+                int totale = table.getRowCount();
 
                 if (row == 0) {
-                    cella.setBackground(new Color(51, 153, 255)); // 1°: Blu
+                    cella.setBackground(new Color(51, 153, 255));  // 1°: Promozione (Blu)
                     cella.setForeground(Color.WHITE);
-                } else if (row >= 1 && row <= 3) {
-                    cella.setBackground(new Color(144, 238, 144)); // 2°-4°: Verde
+                } else if (row >= 1 && row <= 4) {
+                    cella.setBackground(new Color(144, 238, 144)); // 2°-5°: Playoff (Verde)
                     cella.setForeground(Color.BLACK);
-                } else if (row == totaleSquadre - 1) {
-                    cella.setBackground(new Color(255, 102, 102)); // Ultimo: Rosso
+                } else if (row == totale - 1) {
+                    cella.setBackground(new Color(255, 102, 102)); // 16°: Retrocessione (Rosso)
                     cella.setForeground(Color.WHITE);
-                } else if (row >= totaleSquadre - 4 && row <= totaleSquadre - 2) {
-                    cella.setBackground(new Color(255, 204, 102)); // Penultimo-Quartultimo: Arancione
+                } else if (row >= totale - 4 && row <= totale - 2) {
+                    cella.setBackground(new Color(255, 204, 102)); // 13°-15°: Playout (Arancione)
                     cella.setForeground(Color.BLACK);
                 } else {
                     cella.setBackground(Color.WHITE);
@@ -648,15 +672,6 @@ public class FormCampionato extends javax.swing.JFrame {
         });
     }
 
-    private int cercaPosizione(String nomeSquadra) {
-        for (int i = 0; i < stagione.classifica.size(); i++) {
-            if (stagione.classifica.get(i).nome.equals(nomeSquadra)) {
-                return i + 1;
-            }
-        }
-        return -1;
-    }
-
     private void mostraStemma(String nomeSquadra, JLabel etichetta) {
         if (stagione == null || nomeSquadra == null) {
             etichetta.setIcon(null);
@@ -664,24 +679,18 @@ public class FormCampionato extends javax.swing.JFrame {
             return;
         }
 
-        String percorsoLocale = stagione.cartellaLoghi + "/" + nomeSquadra + ".png";
-        File fileLogo = new File(percorsoLocale);
-
+        File fileLogo = new File(stagione.cartellaLoghi + "/" + nomeSquadra + ".png");
         if (fileLogo.exists()) {
-            ImageIcon icona = new ImageIcon(percorsoLocale);
-            Image immagine = icona.getImage().getScaledInstance(90, 90, Image.SCALE_SMOOTH);
+            Image img = new ImageIcon(fileLogo.getPath()).getImage().getScaledInstance(90, 90, Image.SCALE_SMOOTH);
             etichetta.setText("");
-            etichetta.setIcon(new ImageIcon(immagine));
+            etichetta.setIcon(new ImageIcon(img));
         } else {
             etichetta.setIcon(null);
             etichetta.setText(nomeSquadra);
         }
-
     }
-
-
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JButton btnCaricaPercorso;
+    private javax.swing.JButton btnCaricaFile;
     private javax.swing.JButton btnInizia;
     private javax.swing.JButton btnProssimaPartita;
     private javax.swing.JButton btnSalvaPercorso;
@@ -690,15 +699,12 @@ public class FormCampionato extends javax.swing.JFrame {
     private javax.swing.JPanel jPanel1;
     private javax.swing.JPanel jPanel2;
     private javax.swing.JPanel jPanel3;
-    private javax.swing.JScrollPane jScrollPane1;
     private javax.swing.JScrollPane jScrollPane2;
     private javax.swing.JLabel lblLogoCasa;
     private javax.swing.JLabel lblLogoOspiti;
     private javax.swing.JLabel lblLogoSquadraScelta;
     private javax.swing.JLabel lblRisultatoCasa;
     private javax.swing.JLabel lblRisultatoOspiti;
-    private javax.swing.JPanel pnlStatisticheMarcatori;
     private javax.swing.JTable tblClassifica;
-    private javax.swing.JTable tblMarcatori;
     // End of variables declaration//GEN-END:variables
 }

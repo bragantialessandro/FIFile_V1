@@ -12,7 +12,7 @@ public class Squadra {
     public String id;
     public String nome;
     public String stemma;
-    public int forza = 75;
+    public int forza ;
     public int punti;
     public int giocate;
     public int vinte;

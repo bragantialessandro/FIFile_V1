@@ -1,719 +1,242 @@
 [
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "1;2;Capocavallo;15;Ventinella"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "1;3;Casa del Diavolo;14;Tuoro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "1;4;Castel del Piano;13;Selci Nardi"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "1;5;Citta di Castello;12;Santa Sabina"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "1;6;Deruta San Nicolo;11;Pontevalleceppi Ripa"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "1;7;Lama;10;Nestor"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "1;8;Mantignana Montemalbe;9;Marra San Feliciano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "2;16;Virtus Sangiustino;9;Marra San Feliciano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "2;10;Nestor;8;Mantignana Montemalbe"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "2;11;Pontevalleceppi Ripa;7;Lama"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "2;12;Santa Sabina;6;Deruta San Nicolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "2;13;Selci Nardi;5;Citta di Castello"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "2;14;Tuoro;4;Castel del Piano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "2;15;Ventinella;3;Casa del Diavolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "2;1;Calzolaro;2;Capocavallo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "3;2;Capocavallo;16;Virtus Sangiustino"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "3;3;Casa del Diavolo;1;Calzolaro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "3;4;Castel del Piano;15;Ventinella"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "3;5;Citta di Castello;14;Tuoro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "3;6;Deruta San Nicolo;13;Selci Nardi"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "3;7;Lama;12;Santa Sabina"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "3;8;Mantignana Montemalbe;11;Pontevalleceppi Ripa"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "3;9;Marra San Feliciano;10;Nestor"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "4;16;Virtus Sangiustino;10;Nestor"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "4;11;Pontevalleceppi Ripa;9;Marra San Feliciano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "4;12;Santa Sabina;8;Mantignana Montemalbe"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "4;13;Selci Nardi;7;Lama"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "4;14;Tuoro;6;Deruta San Nicolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "4;15;Ventinella;5;Citta di Castello"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "4;1;Calzolaro;4;Castel del Piano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "4;2;Capocavallo;3;Casa del Diavolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "5;3;Casa del Diavolo;16;Virtus Sangiustino"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "5;4;Castel del Piano;2;Capocavallo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "5;5;Citta di Castello;1;Calzolaro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "5;6;Deruta San Nicolo;15;Ventinella"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "5;7;Lama;14;Tuoro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "5;8;Mantignana Montemalbe;13;Selci Nardi"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "5;9;Marra San Feliciano;12;Santa Sabina"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "5;10;Nestor;11;Pontevalleceppi Ripa"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "6;16;Virtus Sangiustino;11;Pontevalleceppi Ripa"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "6;12;Santa Sabina;10;Nestor"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "6;13;Selci Nardi;9;Marra San Feliciano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "6;14;Tuoro;8;Mantignana Montemalbe"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "6;15;Ventinella;7;Lama"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "6;1;Calzolaro;6;Deruta San Nicolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "6;2;Capocavallo;5;Citta di Castello"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "6;3;Casa del Diavolo;4;Castel del Piano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "7;4;Castel del Piano;16;Virtus Sangiustino"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "7;5;Citta di Castello;3;Casa del Diavolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "7;6;Deruta San Nicolo;2;Capocavallo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "7;7;Lama;1;Calzolaro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "7;8;Mantignana Montemalbe;15;Ventinella"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "7;9;Marra San Feliciano;14;Tuoro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "7;10;Nestor;13;Selci Nardi"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "7;11;Pontevalleceppi Ripa;12;Santa Sabina"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "8;16;Virtus Sangiustino;12;Santa Sabina"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "8;13;Selci Nardi;11;Pontevalleceppi Ripa"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "8;14;Tuoro;10;Nestor"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "8;15;Ventinella;9;Marra San Feliciano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "8;1;Calzolaro;8;Mantignana Montemalbe"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "8;2;Capocavallo;7;Lama"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "8;3;Casa del Diavolo;6;Deruta San Nicolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "8;4;Castel del Piano;5;Citta di Castello"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "9;5;Citta di Castello;16;Virtus Sangiustino"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "9;6;Deruta San Nicolo;4;Castel del Piano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "9;7;Lama;3;Casa del Diavolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "9;8;Mantignana Montemalbe;2;Capocavallo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "9;9;Marra San Feliciano;1;Calzolaro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "9;10;Nestor;15;Ventinella"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "9;11;Pontevalleceppi Ripa;14;Tuoro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "9;12;Santa Sabina;13;Selci Nardi"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "10;16;Virtus Sangiustino;13;Selci Nardi"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "10;14;Tuoro;12;Santa Sabina"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "10;15;Ventinella;11;Pontevalleceppi Ripa"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "10;1;Calzolaro;10;Nestor"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "10;2;Capocavallo;9;Marra San Feliciano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "10;3;Casa del Diavolo;8;Mantignana Montemalbe"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "10;4;Castel del Piano;7;Lama"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "10;5;Citta di Castello;6;Deruta San Nicolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "11;6;Deruta San Nicolo;16;Virtus Sangiustino"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "11;7;Lama;5;Citta di Castello"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "11;8;Mantignana Montemalbe;4;Castel del Piano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "11;9;Marra San Feliciano;3;Casa del Diavolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "11;10;Nestor;2;Capocavallo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "11;11;Pontevalleceppi Ripa;1;Calzolaro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "11;12;Santa Sabina;15;Ventinella"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "11;13;Selci Nardi;14;Tuoro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "12;16;Virtus Sangiustino;14;Tuoro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "12;15;Ventinella;13;Selci Nardi"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "12;1;Calzolaro;12;Santa Sabina"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "12;2;Capocavallo;11;Pontevalleceppi Ripa"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "12;3;Casa del Diavolo;10;Nestor"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "12;4;Castel del Piano;9;Marra San Feliciano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "12;5;Citta di Castello;8;Mantignana Montemalbe"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "12;6;Deruta San Nicolo;7;Lama"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "13;7;Lama;16;Virtus Sangiustino"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "13;8;Mantignana Montemalbe;6;Deruta San Nicolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "13;9;Marra San Feliciano;5;Citta di Castello"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "13;10;Nestor;4;Castel del Piano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "13;11;Pontevalleceppi Ripa;3;Casa del Diavolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "13;12;Santa Sabina;2;Capocavallo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "13;13;Selci Nardi;1;Calzolaro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "13;14;Tuoro;15;Ventinella"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "14;16;Virtus Sangiustino;15;Ventinella"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "14;1;Calzolaro;14;Tuoro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "14;2;Capocavallo;13;Selci Nardi"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "14;3;Casa del Diavolo;12;Santa Sabina"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "14;4;Castel del Piano;11;Pontevalleceppi Ripa"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "14;5;Citta di Castello;10;Nestor"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "14;6;Deruta San Nicolo;9;Marra San Feliciano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "14;7;Lama;8;Mantignana Montemalbe"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "15;8;Mantignana Montemalbe;16;Virtus Sangiustino"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "15;9;Marra San Feliciano;7;Lama"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "15;10;Nestor;6;Deruta San Nicolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "15;11;Pontevalleceppi Ripa;5;Citta di Castello"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "15;12;Santa Sabina;4;Castel del Piano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "15;13;Selci Nardi;3;Casa del Diavolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "15;14;Tuoro;2;Capocavallo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "15;15;Ventinella;1;Calzolaro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "16;16;Virtus Sangiustino;1;Calzolaro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "16;15;Ventinella;2;Capocavallo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "16;14;Tuoro;3;Casa del Diavolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "16;13;Selci Nardi;4;Castel del Piano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "16;12;Santa Sabina;5;Citta di Castello"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "16;11;Pontevalleceppi Ripa;6;Deruta San Nicolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "16;10;Nestor;7;Lama"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "16;9;Marra San Feliciano;8;Mantignana Montemalbe"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "17;9;Marra San Feliciano;16;Virtus Sangiustino"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "17;8;Mantignana Montemalbe;10;Nestor"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "17;7;Lama;11;Pontevalleceppi Ripa"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "17;6;Deruta San Nicolo;12;Santa Sabina"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "17;5;Citta di Castello;13;Selci Nardi"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "17;4;Castel del Piano;14;Tuoro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "17;3;Casa del Diavolo;15;Ventinella"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "17;2;Capocavallo;1;Calzolaro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "18;16;Virtus Sangiustino;2;Capocavallo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "18;1;Calzolaro;3;Casa del Diavolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "18;15;Ventinella;4;Castel del Piano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "18;14;Tuoro;5;Citta di Castello"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "18;13;Selci Nardi;6;Deruta San Nicolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "18;12;Santa Sabina;7;Lama"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "18;11;Pontevalleceppi Ripa;8;Mantignana Montemalbe"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "18;10;Nestor;9;Marra San Feliciano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "19;10;Nestor;16;Virtus Sangiustino"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "19;9;Marra San Feliciano;11;Pontevalleceppi Ripa"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "19;8;Mantignana Montemalbe;12;Santa Sabina"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "19;7;Lama;13;Selci Nardi"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "19;6;Deruta San Nicolo;14;Tuoro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "19;5;Citta di Castello;15;Ventinella"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "19;4;Castel del Piano;1;Calzolaro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "19;3;Casa del Diavolo;2;Capocavallo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "20;16;Virtus Sangiustino;3;Casa del Diavolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "20;2;Capocavallo;4;Castel del Piano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "20;1;Calzolaro;5;Citta di Castello"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "20;15;Ventinella;6;Deruta San Nicolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "20;14;Tuoro;7;Lama"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "20;13;Selci Nardi;8;Mantignana Montemalbe"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "20;12;Santa Sabina;9;Marra San Feliciano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "20;11;Pontevalleceppi Ripa;10;Nestor"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "21;11;Pontevalleceppi Ripa;16;Virtus Sangiustino"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "21;10;Nestor;12;Santa Sabina"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "21;9;Marra San Feliciano;13;Selci Nardi"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "21;8;Mantignana Montemalbe;14;Tuoro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "21;7;Lama;15;Ventinella"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "21;6;Deruta San Nicolo;1;Calzolaro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "21;5;Citta di Castello;2;Capocavallo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "21;4;Castel del Piano;3;Casa del Diavolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "22;16;Virtus Sangiustino;4;Castel del Piano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "22;3;Casa del Diavolo;5;Citta di Castello"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "22;2;Capocavallo;6;Deruta San Nicolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "22;1;Calzolaro;7;Lama"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "22;15;Ventinella;8;Mantignana Montemalbe"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "22;14;Tuoro;9;Marra San Feliciano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "22;13;Selci Nardi;10;Nestor"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "22;12;Santa Sabina;11;Pontevalleceppi Ripa"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "23;12;Santa Sabina;16;Virtus Sangiustino"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "23;11;Pontevalleceppi Ripa;13;Selci Nardi"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "23;10;Nestor;14;Tuoro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "23;9;Marra San Feliciano;15;Ventinella"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "23;8;Mantignana Montemalbe;1;Calzolaro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "23;7;Lama;2;Capocavallo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "23;6;Deruta San Nicolo;3;Casa del Diavolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "23;5;Citta di Castello;4;Castel del Piano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "24;16;Virtus Sangiustino;5;Citta di Castello"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "24;4;Castel del Piano;6;Deruta San Nicolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "24;3;Casa del Diavolo;7;Lama"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "24;2;Capocavallo;8;Mantignana Montemalbe"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "24;1;Calzolaro;9;Marra San Feliciano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "24;15;Ventinella;10;Nestor"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "24;14;Tuoro;11;Pontevalleceppi Ripa"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "24;13;Selci Nardi;12;Santa Sabina"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "25;13;Selci Nardi;16;Virtus Sangiustino"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "25;12;Santa Sabina;14;Tuoro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "25;11;Pontevalleceppi Ripa;15;Ventinella"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "25;10;Nestor;1;Calzolaro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "25;9;Marra San Feliciano;2;Capocavallo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "25;8;Mantignana Montemalbe;3;Casa del Diavolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "25;7;Lama;4;Castel del Piano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "25;6;Deruta San Nicolo;5;Citta di Castello"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "26;16;Virtus Sangiustino;6;Deruta San Nicolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "26;5;Citta di Castello;7;Lama"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "26;4;Castel del Piano;8;Mantignana Montemalbe"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "26;3;Casa del Diavolo;9;Marra San Feliciano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "26;2;Capocavallo;10;Nestor"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "26;1;Calzolaro;11;Pontevalleceppi Ripa"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "26;15;Ventinella;12;Santa Sabina"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "26;14;Tuoro;13;Selci Nardi"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "27;14;Tuoro;16;Virtus Sangiustino"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "27;13;Selci Nardi;15;Ventinella"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "27;12;Santa Sabina;1;Calzolaro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "27;11;Pontevalleceppi Ripa;2;Capocavallo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "27;10;Nestor;3;Casa del Diavolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "27;9;Marra San Feliciano;4;Castel del Piano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "27;8;Mantignana Montemalbe;5;Citta di Castello"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "27;7;Lama;6;Deruta San Nicolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "28;16;Virtus Sangiustino;7;Lama"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "28;6;Deruta San Nicolo;8;Mantignana Montemalbe"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "28;5;Citta di Castello;9;Marra San Feliciano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "28;4;Castel del Piano;10;Nestor"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "28;3;Casa del Diavolo;11;Pontevalleceppi Ripa"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "28;2;Capocavallo;12;Santa Sabina"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "28;1;Calzolaro;13;Selci Nardi"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "28;15;Ventinella;14;Tuoro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "29;15;Ventinella;16;Virtus Sangiustino"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "29;14;Tuoro;1;Calzolaro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "29;13;Selci Nardi;2;Capocavallo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "29;12;Santa Sabina;3;Casa del Diavolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "29;11;Pontevalleceppi Ripa;4;Castel del Piano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "29;10;Nestor;5;Citta di Castello"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "29;9;Marra San Feliciano;6;Deruta San Nicolo"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "29;8;Mantignana Montemalbe;7;Lama"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "30;16;Virtus Sangiustino;8;Mantignana Montemalbe"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "30;7;Lama;9;Marra San Feliciano"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "30;6;Deruta San Nicolo;10;Nestor"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "30;5;Citta di Castello;11;Pontevalleceppi Ripa"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "30;4;Castel del Piano;12;Santa Sabina"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "30;3;Casa del Diavolo;13;Selci Nardi"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "30;2;Capocavallo;14;Tuoro"
-    },
-    {
-        "1;1;Calzolaro;16;Virtus Sangiustino": "30;1;Calzolaro;15;Ventinella"
-    }
+  { "giornata": "1", "idCasa": "1", "squadraCasa": "Calzolaro", "idOspite": "16", "squadraOspite": "Virtus Sangiustino" },
+  { "giornata": "1", "idCasa": "2", "squadraCasa": "Capocavallo", "idOspite": "15", "squadraOspite": "Ventinella" },
+  { "giornata": "1", "idCasa": "3", "squadraCasa": "Casa del Diavolo", "idOspite": "14", "squadraOspite": "Tuoro" },
+  { "giornata": "1", "idCasa": "4", "squadraCasa": "Castel del Piano", "idOspite": "13", "squadraOspite": "Selci Nardi" },
+  { "giornata": "1", "idCasa": "5", "squadraCasa": "Citta di Castello", "idOspite": "12", "squadraOspite": "Santa Sabina" },
+  { "giornata": "1", "idCasa": "6", "squadraCasa": "Deruta San Nicolo", "idOspite": "11", "squadraOspite": "Pontevalleceppi Ripa" },
+  { "giornata": "1", "idCasa": "7", "squadraCasa": "Lama", "idOspite": "10", "squadraOspite": "Nestor" },
+  { "giornata": "1", "idCasa": "8", "squadraCasa": "Mantignana Montemalbe", "idOspite": "9", "squadraOspite": "Marra San Feliciano" },
+  { "giornata": "2", "idCasa": "16", "squadraCasa": "Virtus Sangiustino", "idOspite": "9", "squadraOspite": "Marra San Feliciano" },
+  { "giornata": "2", "idCasa": "10", "squadraCasa": "Nestor", "idOspite": "8", "squadraOspite": "Mantignana Montemalbe" },
+  { "giornata": "2", "idCasa": "11", "squadraCasa": "Pontevalleceppi Ripa", "idOspite": "7", "squadraOspite": "Lama" },
+  { "giornata": "2", "idCasa": "12", "squadraCasa": "Santa Sabina", "idOspite": "6", "squadraOspite": "Deruta San Nicolo" },
+  { "giornata": "2", "idCasa": "13", "squadraCasa": "Selci Nardi", "idOspite": "5", "squadraOspite": "Citta di Castello" },
+  { "giornata": "2", "idCasa": "14", "squadraCasa": "Tuoro", "idOspite": "4", "squadraOspite": "Castel del Piano" },
+  { "giornata": "2", "idCasa": "15", "squadraCasa": "Ventinella", "idOspite": "3", "squadraOspite": "Casa del Diavolo" },
+  { "giornata": "2", "idCasa": "1", "squadraCasa": "Calzolaro", "idOspite": "2", "squadraOspite": "Capocavallo" },
+  { "giornata": "3", "idCasa": "2", "squadraCasa": "Capocavallo", "idOspite": "16", "squadraOspite": "Virtus Sangiustino" },
+  { "giornata": "3", "idCasa": "3", "squadraCasa": "Casa del Diavolo", "idOspite": "1", "squadraOspite": "Calzolaro" },
+  { "giornata": "3", "idCasa": "4", "squadraCasa": "Castel del Piano", "idOspite": "15", "squadraOspite": "Ventinella" },
+  { "giornata": "3", "idCasa": "5", "squadraCasa": "Citta di Castello", "idOspite": "14", "squadraOspite": "Tuoro" },
+  { "giornata": "3", "idCasa": "6", "squadraCasa": "Deruta San Nicolo", "idOspite": "13", "squadraOspite": "Selci Nardi" },
+  { "giornata": "3", "idCasa": "7", "squadraCasa": "Lama", "idOspite": "12", "squadraOspite": "Santa Sabina" },
+  { "giornata": "3", "idCasa": "8", "squadraCasa": "Mantignana Montemalbe", "idOspite": "11", "squadraOspite": "Pontevalleceppi Ripa" },
+  { "giornata": "3", "idCasa": "9", "squadraCasa": "Marra San Feliciano", "idOspite": "10", "squadraOspite": "Nestor" },
+  { "giornata": "4", "idCasa": "16", "squadraCasa": "Virtus Sangiustino", "idOspite": "10", "squadraOspite": "Nestor" },
+  { "giornata": "4", "idCasa": "11", "squadraCasa": "Pontevalleceppi Ripa", "idOspite": "9", "squadraOspite": "Marra San Feliciano" },
+  { "giornata": "4", "idCasa": "12", "squadraCasa": "Santa Sabina", "idOspite": "8", "squadraOspite": "Mantignana Montemalbe" },
+  { "giornata": "4", "idCasa": "13", "squadraCasa": "Selci Nardi", "idOspite": "7", "squadraOspite": "Lama" },
+  { "giornata": "4", "idCasa": "14", "squadraCasa": "Tuoro", "idOspite": "6", "squadraOspite": "Deruta San Nicolo" },
+  { "giornata": "4", "idCasa": "15", "squadraCasa": "Ventinella", "idOspite": "5", "squadraOspite": "Citta di Castello" },
+  { "giornata": "4", "idCasa": "1", "squadraCasa": "Calzolaro", "idOspite": "4", "squadraOspite": "Castel del Piano" },
+  { "giornata": "4", "idCasa": "2", "squadraCasa": "Capocavallo", "idOspite": "3", "squadraOspite": "Casa del Diavolo" },
+  { "giornata": "5", "idCasa": "3", "squadraCasa": "Casa del Diavolo", "idOspite": "16", "squadraOspite": "Virtus Sangiustino" },
+  { "giornata": "5", "idCasa": "4", "squadraCasa": "Castel del Piano", "idOspite": "2", "squadraOspite": "Capocavallo" },
+  { "giornata": "5", "idCasa": "5", "squadraCasa": "Citta di Castello", "idOspite": "1", "squadraOspite": "Calzolaro" },
+  { "giornata": "5", "idCasa": "6", "squadraCasa": "Deruta San Nicolo", "idOspite": "15", "squadraOspite": "Ventinella" },
+  { "giornata": "5", "idCasa": "7", "squadraCasa": "Lama", "idOspite": "14", "squadraOspite": "Tuoro" },
+  { "giornata": "5", "idCasa": "8", "squadraCasa": "Mantignana Montemalbe", "idOspite": "13", "squadraOspite": "Selci Nardi" },
+  { "giornata": "5", "idCasa": "9", "squadraCasa": "Marra San Feliciano", "idOspite": "12", "squadraOspite": "Santa Sabina" },
+  { "giornata": "5", "idCasa": "10", "squadraCasa": "Nestor", "idOspite": "11", "squadraOspite": "Pontevalleceppi Ripa" },
+  { "giornata": "6", "idCasa": "16", "squadraCasa": "Virtus Sangiustino", "idOspite": "11", "squadraOspite": "Pontevalleceppi Ripa" },
+  { "giornata": "6", "idCasa": "12", "squadraCasa": "Santa Sabina", "idOspite": "10", "squadraOspite": "Nestor" },
+  { "giornata": "6", "idCasa": "13", "squadraCasa": "Selci Nardi", "idOspite": "9", "squadraOspite": "Marra San Feliciano" },
+  { "giornata": "6", "idCasa": "14", "squadraCasa": "Tuoro", "idOspite": "8", "squadraOspite": "Mantignana Montemalbe" },
+  { "giornata": "6", "idCasa": "15", "squadraCasa": "Ventinella", "idOspite": "7", "squadraOspite": "Lama" },
+  { "giornata": "6", "idCasa": "1", "squadraCasa": "Calzolaro", "idOspite": "6", "squadraOspite": "Deruta San Nicolo" },
+  { "giornata": "6", "idCasa": "2", "squadraCasa": "Capocavallo", "idOspite": "5", "squadraOspite": "Citta di Castello" },
+  { "giornata": "6", "idCasa": "3", "squadraCasa": "Casa del Diavolo", "idOspite": "4", "squadraOspite": "Castel del Piano" },
+  { "giornata": "7", "idCasa": "4", "squadraCasa": "Castel del Piano", "idOspite": "16", "squadraOspite": "Virtus Sangiustino" },
+  { "giornata": "7", "idCasa": "5", "squadraCasa": "Citta di Castello", "idOspite": "3", "squadraOspite": "Casa del Diavolo" },
+  { "giornata": "7", "idCasa": "6", "squadraCasa": "Deruta San Nicolo", "idOspite": "2", "squadraOspite": "Capocavallo" },
+  { "giornata": "7", "idCasa": "7", "squadraCasa": "Lama", "idOspite": "1", "squadraOspite": "Calzolaro" },
+  { "giornata": "7", "idCasa": "8", "squadraCasa": "Mantignana Montemalbe", "idOspite": "15", "squadraOspite": "Ventinella" },
+  { "giornata": "7", "idCasa": "9", "squadraCasa": "Marra San Feliciano", "idOspite": "14", "squadraOspite": "Tuoro" },
+  { "giornata": "7", "idCasa": "10", "squadraCasa": "Nestor", "idOspite": "13", "squadraOspite": "Selci Nardi" },
+  { "giornata": "7", "idCasa": "11", "squadraCasa": "Pontevalleceppi Ripa", "idOspite": "12", "squadraOspite": "Santa Sabina" },
+  { "giornata": "8", "idCasa": "16", "squadraCasa": "Virtus Sangiustino", "idOspite": "12", "squadraOspite": "Santa Sabina" },
+  { "giornata": "8", "idCasa": "13", "squadraCasa": "Selci Nardi", "idOspite": "11", "squadraOspite": "Pontevalleceppi Ripa" },
+  { "giornata": "8", "idCasa": "14", "squadraCasa": "Tuoro", "idOspite": "10", "squadraOspite": "Nestor" },
+  { "giornata": "8", "idCasa": "15", "squadraCasa": "Ventinella", "idOspite": "9", "squadraOspite": "Marra San Feliciano" },
+  { "giornata": "8", "idCasa": "1", "squadraCasa": "Calzolaro", "idOspite": "8", "squadraOspite": "Mantignana Montemalbe" },
+  { "giornata": "8", "idCasa": "2", "squadraCasa": "Capocavallo", "idOspite": "7", "squadraOspite": "Lama" },
+  { "giornata": "8", "idCasa": "3", "squadraCasa": "Casa del Diavolo", "idOspite": "6", "squadraOspite": "Deruta San Nicolo" },
+  { "giornata": "8", "idCasa": "4", "squadraCasa": "Castel del Piano", "idOspite": "5", "squadraOspite": "Citta di Castello" },
+  { "giornata": "9", "idCasa": "5", "squadraCasa": "Citta di Castello", "idOspite": "16", "squadraOspite": "Virtus Sangiustino" },
+  { "giornata": "9", "idCasa": "6", "squadraCasa": "Deruta San Nicolo", "idOspite": "4", "squadraOspite": "Castel del Piano" },
+  { "giornata": "9", "idCasa": "7", "squadraCasa": "Lama", "idOspite": "3", "squadraOspite": "Casa del Diavolo" },
+  { "giornata": "9", "idCasa": "8", "squadraCasa": "Mantignana Montemalbe", "idOspite": "2", "squadraOspite": "Capocavallo" },
+  { "giornata": "9", "idCasa": "9", "squadraCasa": "Marra San Feliciano", "idOspite": "1", "squadraOspite": "Calzolaro" },
+  { "giornata": "9", "idCasa": "10", "squadraCasa": "Nestor", "idOspite": "15", "squadraOspite": "Ventinella" },
+  { "giornata": "9", "idCasa": "11", "squadraCasa": "Pontevalleceppi Ripa", "idOspite": "14", "squadraOspite": "Tuoro" },
+  { "giornata": "9", "idCasa": "12", "squadraCasa": "Santa Sabina", "idOspite": "13", "squadraOspite": "Selci Nardi" },
+  { "giornata": "10", "idCasa": "16", "squadraCasa": "Virtus Sangiustino", "idOspite": "13", "squadraOspite": "Selci Nardi" },
+  { "giornata": "10", "idCasa": "14", "squadraCasa": "Tuoro", "idOspite": "12", "squadraOspite": "Santa Sabina" },
+  { "giornata": "10", "idCasa": "15", "squadraCasa": "Ventinella", "idOspite": "11", "squadraOspite": "Pontevalleceppi Ripa" },
+  { "giornata": "10", "idCasa": "1", "squadraCasa": "Calzolaro", "idOspite": "10", "squadraOspite": "Nestor" },
+  { "giornata": "10", "idCasa": "2", "squadraCasa": "Capocavallo", "idOspite": "9", "squadraOspite": "Marra San Feliciano" },
+  { "giornata": "10", "idCasa": "3", "squadraCasa": "Casa del Diavolo", "idOspite": "8", "squadraOspite": "Mantignana Montemalbe" },
+  { "giornata": "10", "idCasa": "4", "squadraCasa": "Castel del Piano", "idOspite": "7", "squadraOspite": "Lama" },
+  { "giornata": "10", "idCasa": "5", "squadraCasa": "Citta di Castello", "idOspite": "6", "squadraOspite": "Deruta San Nicolo" },
+  { "giornata": "11", "idCasa": "6", "squadraCasa": "Deruta San Nicolo", "idOspite": "16", "squadraOspite": "Virtus Sangiustino" },
+  { "giornata": "11", "idCasa": "7", "squadraCasa": "Lama", "idOspite": "5", "squadraOspite": "Citta di Castello" },
+  { "giornata": "11", "idCasa": "8", "squadraCasa": "Mantignana Montemalbe", "idOspite": "4", "squadraOspite": "Castel del Piano" },
+  { "giornata": "11", "idCasa": "9", "squadraCasa": "Marra San Feliciano", "idOspite": "3", "squadraOspite": "Casa del Diavolo" },
+  { "giornata": "11", "idCasa": "10", "squadraCasa": "Nestor", "idOspite": "2", "squadraOspite": "Capocavallo" },
+  { "giornata": "11", "idCasa": "11", "squadraCasa": "Pontevalleceppi Ripa", "idOspite": "1", "squadraOspite": "Calzolaro" },
+  { "giornata": "11", "idCasa": "12", "squadraCasa": "Santa Sabina", "idOspite": "15", "squadraOspite": "Ventinella" },
+  { "giornata": "11", "idCasa": "13", "squadraCasa": "Selci Nardi", "idOspite": "14", "squadraOspite": "Tuoro" },
+  { "giornata": "12", "idCasa": "16", "squadraCasa": "Virtus Sangiustino", "idOspite": "14", "squadraOspite": "Tuoro" },
+  { "giornata": "12", "idCasa": "15", "squadraCasa": "Ventinella", "idOspite": "13", "squadraOspite": "Selci Nardi" },
+  { "giornata": "12", "idCasa": "1", "squadraCasa": "Calzolaro", "idOspite": "12", "squadraOspite": "Santa Sabina" },
+  { "giornata": "12", "idCasa": "2", "squadraCasa": "Capocavallo", "idOspite": "11", "squadraOspite": "Pontevalleceppi Ripa" },
+  { "giornata": "12", "idCasa": "3", "squadraCasa": "Casa del Diavolo", "idOspite": "10", "squadraOspite": "Nestor" },
+  { "giornata": "12", "idCasa": "4", "squadraCasa": "Castel del Piano", "idOspite": "9", "squadraOspite": "Marra San Feliciano" },
+  { "giornata": "12", "idCasa": "5", "squadraCasa": "Citta di Castello", "idOspite": "8", "squadraOspite": "Mantignana Montemalbe" },
+  { "giornata": "12", "idCasa": "6", "squadraCasa": "Deruta San Nicolo", "idOspite": "7", "squadraOspite": "Lama" },
+  { "giornata": "13", "idCasa": "7", "squadraCasa": "Lama", "idOspite": "16", "squadraOspite": "Virtus Sangiustino" },
+  { "giornata": "13", "idCasa": "8", "squadraCasa": "Mantignana Montemalbe", "idOspite": "6", "squadraOspite": "Deruta San Nicolo" },
+  { "giornata": "13", "idCasa": "9", "squadraCasa": "Marra San Feliciano", "idOspite": "5", "squadraOspite": "Citta di Castello" },
+  { "giornata": "13", "idCasa": "10", "squadraCasa": "Nestor", "idOspite": "4", "squadraOspite": "Castel del Piano" },
+  { "giornata": "13", "idCasa": "11", "squadraCasa": "Pontevalleceppi Ripa", "idOspite": "3", "squadraOspite": "Casa del Diavolo" },
+  { "giornata": "13", "idCasa": "12", "squadraCasa": "Santa Sabina", "idOspite": "2", "squadraOspite": "Capocavallo" },
+  { "giornata": "13", "idCasa": "13", "squadraCasa": "Selci Nardi", "idOspite": "1", "squadraOspite": "Calzolaro" },
+  { "giornata": "13", "idCasa": "14", "squadraCasa": "Tuoro", "idOspite": "15", "squadraOspite": "Ventinella" },
+  { "giornata": "14", "idCasa": "16", "squadraCasa": "Virtus Sangiustino", "idOspite": "15", "squadraOspite": "Ventinella" },
+  { "giornata": "14", "idCasa": "1", "squadraCasa": "Calzolaro", "idOspite": "14", "squadraOspite": "Tuoro" },
+  { "giornata": "14", "idCasa": "2", "squadraCasa": "Capocavallo", "idOspite": "13", "squadraOspite": "Selci Nardi" },
+  { "giornata": "14", "idCasa": "3", "squadraCasa": "Casa del Diavolo", "idOspite": "12", "squadraOspite": "Santa Sabina" },
+  { "giornata": "14", "idCasa": "4", "squadraCasa": "Castel del Piano", "idOspite": "11", "squadraOspite": "Pontevalleceppi Ripa" },
+  { "giornata": "14", "idCasa": "5", "squadraCasa": "Citta di Castello", "idOspite": "10", "squadraOspite": "Nestor" },
+  { "giornata": "14", "idCasa": "6", "squadraCasa": "Deruta San Nicolo", "idOspite": "9", "squadraOspite": "Marra San Feliciano" },
+  { "giornata": "14", "idCasa": "7", "squadraCasa": "Lama", "idOspite": "8", "squadraOspite": "Mantignana Montemalbe" },
+  { "giornata": "15", "idCasa": "8", "squadraCasa": "Mantignana Montemalbe", "idOspite": "16", "squadraOspite": "Virtus Sangiustino" },
+  { "giornata": "15", "idCasa": "9", "squadraCasa": "Marra San Feliciano", "idOspite": "7", "squadraOspite": "Lama" },
+  { "giornata": "15", "idCasa": "10", "squadraCasa": "Nestor", "idOspite": "6", "squadraOspite": "Deruta San Nicolo" },
+  { "giornata": "15", "idCasa": "11", "squadraCasa": "Pontevalleceppi Ripa", "idOspite": "5", "squadraOspite": "Citta di Castello" },
+  { "giornata": "15", "idCasa": "12", "squadraCasa": "Santa Sabina", "idOspite": "4", "squadraOspite": "Castel del Piano" },
+  { "giornata": "15", "idCasa": "13", "squadraCasa": "Selci Nardi", "idOspite": "3", "squadraOspite": "Casa del Diavolo" },
+  { "giornata": "15", "idCasa": "14", "squadraCasa": "Tuoro", "idOspite": "2", "squadraOspite": "Capocavallo" },
+  { "giornata": "15", "idCasa": "15", "squadraCasa": "Ventinella", "idOspite": "1", "squadraOspite": "Calzolaro" },
+  { "giornata": "16", "idCasa": "16", "squadraCasa": "Virtus Sangiustino", "idOspite": "1", "squadraOspite": "Calzolaro" },
+  { "giornata": "16", "idCasa": "15", "squadraCasa": "Ventinella", "idOspite": "2", "squadraOspite": "Capocavallo" },
+  { "giornata": "16", "idCasa": "14", "squadraCasa": "Tuoro", "idOspite": "3", "squadraOspite": "Casa del Diavolo" },
+  { "giornata": "16", "idCasa": "13", "squadraCasa": "Selci Nardi", "idOspite": "4", "squadraOspite": "Castel del Piano" },
+  { "giornata": "16", "idCasa": "12", "squadraCasa": "Santa Sabina", "idOspite": "5", "squadraOspite": "Citta di Castello" },
+  { "giornata": "16", "idCasa": "11", "squadraCasa": "Pontevalleceppi Ripa", "idOspite": "6", "squadraOspite": "Deruta San Nicolo" },
+  { "giornata": "16", "idCasa": "10", "squadraCasa": "Nestor", "idOspite": "7", "squadraOspite": "Lama" },
+  { "giornata": "16", "idCasa": "9", "squadraCasa": "Marra San Feliciano", "idOspite": "8", "squadraOspite": "Mantignana Montemalbe" },
+  { "giornata": "17", "idCasa": "9", "squadraCasa": "Marra San Feliciano", "idOspite": "16", "squadraOspite": "Virtus Sangiustino" },
+  { "giornata": "17", "idCasa": "8", "squadraCasa": "Mantignana Montemalbe", "idOspite": "10", "squadraOspite": "Nestor" },
+  { "giornata": "17", "idCasa": "7", "squadraCasa": "Lama", "idOspite": "11", "squadraOspite": "Pontevalleceppi Ripa" },
+  { "giornata": "17", "idCasa": "6", "squadraCasa": "Deruta San Nicolo", "idOspite": "12", "squadraOspite": "Santa Sabina" },
+  { "giornata": "17", "idCasa": "5", "squadraCasa": "Citta di Castello", "idOspite": "13", "squadraOspite": "Selci Nardi" },
+  { "giornata": "17", "idCasa": "4", "squadraCasa": "Castel del Piano", "idOspite": "14", "squadraOspite": "Tuoro" },
+  { "giornata": "17", "idCasa": "3", "squadraCasa": "Casa del Diavolo", "idOspite": "15", "squadraOspite": "Ventinella" },
+  { "giornata": "17", "idCasa": "2", "squadraCasa": "Capocavallo", "idOspite": "1", "squadraOspite": "Calzolaro" },
+  { "giornata": "18", "idCasa": "16", "squadraCasa": "Virtus Sangiustino", "idOspite": "2", "squadraOspite": "Capocavallo" },
+  { "giornata": "18", "idCasa": "1", "squadraCasa": "Calzolaro", "idOspite": "3", "squadraOspite": "Casa del Diavolo" },
+  { "giornata": "18", "idCasa": "15", "squadraCasa": "Ventinella", "idOspite": "4", "squadraOspite": "Castel del Piano" },
+  { "giornata": "18", "idCasa": "14", "squadraCasa": "Tuoro", "idOspite": "5", "squadraOspite": "Citta di Castello" },
+  { "giornata": "18", "idCasa": "13", "squadraCasa": "Selci Nardi", "idOspite": "6", "squadraOspite": "Deruta San Nicolo" },
+  { "giornata": "18", "idCasa": "12", "squadraCasa": "Santa Sabina", "idOspite": "7", "squadraOspite": "Lama" },
+  { "giornata": "18", "idCasa": "11", "squadraCasa": "Pontevalleceppi Ripa", "idOspite": "8", "squadraOspite": "Mantignana Montemalbe" },
+  { "giornata": "18", "idCasa": "10", "squadraCasa": "Nestor", "idOspite": "9", "squadraOspite": "Marra San Feliciano" },
+  { "giornata": "19", "idCasa": "10", "squadraCasa": "Nestor", "idOspite": "16", "squadraOspite": "Virtus Sangiustino" },
+  { "giornata": "19", "idCasa": "9", "squadraCasa": "Marra San Feliciano", "idOspite": "11", "squadraOspite": "Pontevalleceppi Ripa" },
+  { "giornata": "19", "idCasa": "8", "squadraCasa": "Mantignana Montemalbe", "idOspite": "12", "squadraOspite": "Santa Sabina" },
+  { "giornata": "19", "idCasa": "7", "squadraCasa": "Lama", "idOspite": "13", "squadraOspite": "Selci Nardi" },
+  { "giornata": "19", "idCasa": "6", "squadraCasa": "Deruta San Nicolo", "idOspite": "14", "squadraOspite": "Tuoro" },
+  { "giornata": "19", "idCasa": "5", "squadraCasa": "Citta di Castello", "idOspite": "15", "squadraOspite": "Ventinella" },
+  { "giornata": "19", "idCasa": "4", "squadraCasa": "Castel del Piano", "idOspite": "1", "squadraOspite": "Calzolaro" },
+  { "giornata": "19", "idCasa": "3", "squadraCasa": "Casa del Diavolo", "idOspite": "2", "squadraOspite": "Capocavallo" },
+  { "giornata": "20", "idCasa": "16", "squadraCasa": "Virtus Sangiustino", "idOspite": "3", "squadraOspite": "Casa del Diavolo" },
+  { "giornata": "20", "idCasa": "2", "squadraCasa": "Capocavallo", "idOspite": "4", "squadraOspite": "Castel del Piano" },
+  { "giornata": "20", "idCasa": "1", "squadraCasa": "Calzolaro", "idOspite": "5", "squadraOspite": "Citta di Castello" },
+  { "giornata": "20", "idCasa": "15", "squadraCasa": "Ventinella", "idOspite": "6", "squadraOspite": "Deruta San Nicolo" },
+  { "giornata": "20", "idCasa": "14", "squadraCasa": "Tuoro", "idOspite": "7", "squadraOspite": "Lama" },
+  { "giornata": "20", "idCasa": "13", "squadraCasa": "Selci Nardi", "idOspite": "8", "squadraOspite": "Mantignana Montemalbe" },
+  { "giornata": "20", "idCasa": "12", "squadraCasa": "Santa Sabina", "idOspite": "9", "squadraOspite": "Marra San Feliciano" },
+  { "giornata": "20", "idCasa": "11", "squadraCasa": "Pontevalleceppi Ripa", "idOspite": "10", "squadraOspite": "Nestor" },
+  { "giornata": "21", "idCasa": "11", "squadraCasa": "Pontevalleceppi Ripa", "idOspite": "16", "squadraOspite": "Virtus Sangiustino" },
+  { "giornata": "21", "idCasa": "10", "squadraCasa": "Nestor", "idOspite": "12", "squadraOspite": "Santa Sabina" },
+  { "giornata": "21", "idCasa": "9", "squadraCasa": "Marra San Feliciano", "idOspite": "13", "squadraOspite": "Selci Nardi" },
+  { "giornata": "21", "idCasa": "8", "squadraCasa": "Mantignana Montemalbe", "idOspite": "14", "squadraOspite": "Tuoro" },
+  { "giornata": "21", "idCasa": "7", "squadraCasa": "Lama", "idOspite": "15", "squadraOspite": "Ventinella" },
+  { "giornata": "21", "idCasa": "6", "squadraCasa": "Deruta San Nicolo", "idOspite": "1", "squadraOspite": "Calzolaro" },
+  { "giornata": "21", "idCasa": "5", "squadraCasa": "Citta di Castello", "idOspite": "2", "squadraOspite": "Capocavallo" },
+  { "giornata": "21", "idCasa": "4", "squadraCasa": "Castel del Piano", "idOspite": "3", "squadraOspite": "Casa del Diavolo" },
+  { "giornata": "22", "idCasa": "16", "squadraCasa": "Virtus Sangiustino", "idOspite": "4", "squadraOspite": "Castel del Piano" },
+  { "giornata": "22", "idCasa": "3", "squadraCasa": "Casa del Diavolo", "idOspite": "5", "squadraOspite": "Citta di Castello" },
+  { "giornata": "22", "idCasa": "2", "squadraCasa": "Capocavallo", "idOspite": "6", "squadraOspite": "Deruta San Nicolo" },
+  { "giornata": "22", "idCasa": "1", "squadraCasa": "Calzolaro", "idOspite": "7", "squadraOspite": "Lama" },
+  { "giornata": "22", "idCasa": "15", "squadraCasa": "Ventinella", "idOspite": "8", "squadraOspite": "Mantignana Montemalbe" },
+  { "giornata": "22", "idCasa": "14", "squadraCasa": "Tuoro", "idOspite": "9", "squadraOspite": "Marra San Feliciano" },
+  { "giornata": "22", "idCasa": "13", "squadraCasa": "Selci Nardi", "idOspite": "10", "squadraOspite": "Nestor" },
+  { "giornata": "22", "idCasa": "12", "squadraCasa": "Santa Sabina", "idOspite": "11", "squadraOspite": "Pontevalleceppi Ripa" },
+  { "giornata": "23", "idCasa": "12", "squadraCasa": "Santa Sabina", "idOspite": "16", "squadraOspite": "Virtus Sangiustino" },
+  { "giornata": "23", "idCasa": "11", "squadraCasa": "Pontevalleceppi Ripa", "idOspite": "13", "squadraOspite": "Selci Nardi" },
+  { "giornata": "23", "idCasa": "10", "squadraCasa": "Nestor", "idOspite": "14", "squadraOspite": "Tuoro" },
+  { "giornata": "23", "idCasa": "9", "squadraCasa": "Marra San Feliciano", "idOspite": "15", "squadraOspite": "Ventinella" },
+  { "giornata": "23", "idCasa": "8", "squadraCasa": "Mantignana Montemalbe", "idOspite": "1", "squadraOspite": "Calzolaro" },
+  { "giornata": "23", "idCasa": "7", "squadraCasa": "Lama", "idOspite": "2", "squadraOspite": "Capocavallo" },
+  { "giornata": "23", "idCasa": "6", "squadraCasa": "Deruta San Nicolo", "idOspite": "3", "squadraOspite": "Casa del Diavolo" },
+  { "giornata": "23", "idCasa": "5", "squadraCasa": "Citta di Castello", "idOspite": "4", "squadraOspite": "Castel del Piano" },
+  { "giornata": "24", "idCasa": "16", "squadraCasa": "Virtus Sangiustino", "idOspite": "5", "squadraOspite": "Citta di Castello" },
+  { "giornata": "24", "idCasa": "4", "squadraCasa": "Castel del Piano", "idOspite": "6", "squadraOspite": "Deruta San Nicolo" },
+  { "giornata": "24", "idCasa": "3", "squadraCasa": "Casa del Diavolo", "idOspite": "7", "squadraOspite": "Lama" },
+  { "giornata": "24", "idCasa": "2", "squadraCasa": "Capocavallo", "idOspite": "8", "squadraOspite": "Mantignana Montemalbe" },
+  { "giornata": "24", "idCasa": "1", "squadraCasa": "Calzolaro", "idOspite": "9", "squadraOspite": "Marra San Feliciano" },
+  { "giornata": "24", "idCasa": "15", "squadraCasa": "Ventinella", "idOspite": "10", "squadraOspite": "Nestor" },
+  { "giornata": "24", "idCasa": "14", "squadraCasa": "Tuoro", "idOspite": "11", "squadraOspite": "Pontevalleceppi Ripa" },
+  { "giornata": "24", "idCasa": "13", "squadraCasa": "Selci Nardi", "idOspite": "12", "squadraOspite": "Santa Sabina" },
+  { "giornata": "25", "idCasa": "13", "squadraCasa": "Selci Nardi", "idOspite": "16", "squadraOspite": "Virtus Sangiustino" },
+  { "giornata": "25", "idCasa": "12", "squadraCasa": "Santa Sabina", "idOspite": "14", "squadraOspite": "Tuoro" },
+  { "giornata": "25", "idCasa": "11", "squadraCasa": "Pontevalleceppi Ripa", "idOspite": "15", "squadraOspite": "Ventinella" },
+  { "giornata": "25", "idCasa": "10", "squadraCasa": "Nestor", "idOspite": "1", "squadraOspite": "Calzolaro" },
+  { "giornata": "25", "idCasa": "9", "squadraCasa": "Marra San Feliciano", "idOspite": "2", "squadraOspite": "Capocavallo" },
+  { "giornata": "25", "idCasa": "8", "squadraCasa": "Mantignana Montemalbe", "idOspite": "3", "squadraOspite": "Casa del Diavolo" },
+  { "giornata": "25", "idCasa": "7", "squadraCasa": "Lama", "idOspite": "4", "squadraOspite": "Castel del Piano" },
+  { "giornata": "25", "idCasa": "6", "squadraCasa": "Deruta San Nicolo", "idOspite": "5", "squadraOspite": "Citta di Castello" },
+  { "giornata": "26", "idCasa": "16", "squadraCasa": "Virtus Sangiustino", "idOspite": "6", "squadraOspite": "Deruta San Nicolo" },
+  { "giornata": "26", "idCasa": "5", "squadraCasa": "Citta di Castello", "idOspite": "7", "squadraOspite": "Lama" },
+  { "giornata": "26", "idCasa": "4", "squadraCasa": "Castel del Piano", "idOspite": "8", "squadraOspite": "Mantignana Montemalbe" },
+  { "giornata": "26", "idCasa": "3", "squadraCasa": "Casa del Diavolo", "idOspite": "9", "squadraOspite": "Marra San Feliciano" },
+  { "giornata": "26", "idCasa": "2", "squadraCasa": "Capocavallo", "idOspite": "10", "squadraOspite": "Nestor" },
+  { "giornata": "26", "idCasa": "1", "squadraCasa": "Calzolaro", "idOspite": "11", "squadraOspite": "Pontevalleceppi Ripa" },
+  { "giornata": "26", "idCasa": "15", "squadraCasa": "Ventinella", "idOspite": "12", "squadraOspite": "Santa Sabina" },
+  { "giornata": "26", "idCasa": "14", "squadraCasa": "Tuoro", "idOspite": "13", "squadraOspite": "Selci Nardi" },
+  { "giornata": "27", "idCasa": "14", "squadraCasa": "Tuoro", "idOspite": "16", "squadraOspite": "Virtus Sangiustino" },
+  { "giornata": "27", "idCasa": "13", "squadraCasa": "Selci Nardi", "idOspite": "15", "squadraOspite": "Ventinella" },
+  { "giornata": "27", "idCasa": "12", "squadraCasa": "Santa Sabina", "idOspite": "1", "squadraOspite": "Calzolaro" },
+  { "giornata": "27", "idCasa": "11", "squadraCasa": "Pontevalleceppi Ripa", "idOspite": "2", "squadraOspite": "Capocavallo" },
+  { "giornata": "27", "idCasa": "10", "squadraCasa": "Nestor", "idOspite": "3", "squadraOspite": "Casa del Diavolo" },
+  { "giornata": "27", "idCasa": "9", "squadraCasa": "Marra San Feliciano", "idOspite": "4", "squadraOspite": "Castel del Piano" },
+  { "giornata": "27", "idCasa": "8", "squadraCasa": "Mantignana Montemalbe", "idOspite": "5", "squadraOspite": "Citta di Castello" },
+  { "giornata": "27", "idCasa": "7", "squadraCasa": "Lama", "idOspite": "6", "squadraOspite": "Deruta San Nicolo" },
+  { "giornata": "28", "idCasa": "16", "squadraCasa": "Virtus Sangiustino", "idOspite": "7", "squadraOspite": "Lama" },
+  { "giornata": "28", "idCasa": "6", "squadraCasa": "Deruta San Nicolo", "idOspite": "8", "squadraOspite": "Mantignana Montemalbe" },
+  { "giornata": "28", "idCasa": "5", "squadraCasa": "Citta di Castello", "idOspite": "9", "squadraOspite": "Marra San Feliciano" },
+  { "giornata": "28", "idCasa": "4", "squadraCasa": "Castel del Piano", "idOspite": "10", "squadraOspite": "Nestor" },
+  { "giornata": "28", "idCasa": "3", "squadraCasa": "Casa del Diavolo", "idOspite": "11", "squadraOspite": "Pontevalleceppi Ripa" },
+  { "giornata": "28", "idCasa": "2", "squadraCasa": "Capocavallo", "idOspite": "12", "squadraOspite": "Santa Sabina" },
+  { "giornata": "28", "idCasa": "1", "squadraCasa": "Calzolaro", "idOspite": "13", "squadraOspite": "Selci Nardi" },
+  { "giornata": "28", "idCasa": "15", "squadraCasa": "Ventinella", "idOspite": "14", "squadraOspite": "Tuoro" },
+  { "giornata": "29", "idCasa": "15", "squadraCasa": "Ventinella", "idOspite": "16", "squadraOspite": "Virtus Sangiustino" },
+  { "giornata": "29", "idCasa": "14", "squadraCasa": "Tuoro", "idOspite": "1", "squadraOspite": "Calzolaro" },
+  { "giornata": "29", "idCasa": "13", "squadraCasa": "Selci Nardi", "idOspite": "2", "squadraOspite": "Capocavallo" },
+  { "giornata": "29", "idCasa": "12", "squadraCasa": "Santa Sabina", "idOspite": "3", "squadraOspite": "Casa del Diavolo" },
+  { "giornata": "29", "idCasa": "11", "squadraCasa": "Pontevalleceppi Ripa", "idOspite": "4", "squadraOspite": "Castel del Piano" },
+  { "giornata": "29", "idCasa": "10", "squadraCasa": "Nestor", "idOspite": "5", "squadraOspite": "Citta di Castello" },
+  { "giornata": "29", "idCasa": "9", "squadraCasa": "Marra San Feliciano", "idOspite": "6", "squadraOspite": "Deruta San Nicolo" },
+  { "giornata": "29", "idCasa": "8", "squadraCasa": "Mantignana Montemalbe", "idOspite": "7", "squadraOspite": "Lama" },
+  { "giornata": "30", "idCasa": "16", "squadraCasa": "Virtus Sangiustino", "idOspite": "8", "squadraOspite": "Mantignana Montemalbe" },
+  { "giornata": "30", "idCasa": "7", "squadraCasa": "Lama", "idOspite": "9", "squadraOspite": "Marra San Feliciano" },
+  { "giornata": "30", "idCasa": "6", "squadraCasa": "Deruta San Nicolo", "idOspite": "10", "squadraOspite": "Nestor" },
+  { "giornata": "30", "idCasa": "5", "squadraCasa": "Citta di Castello", "idOspite": "11", "squadraOspite": "Pontevalleceppi Ripa" },
+  { "giornata": "30", "idCasa": "4", "squadraCasa": "Castel del Piano", "idOspite": "12", "squadraOspite": "Santa Sabina" },
+  { "giornata": "30", "idCasa": "3", "squadraCasa": "Casa del Diavolo", "idOspite": "13", "squadraOspite": "Selci Nardi" },
+  { "giornata": "30", "idCasa": "2", "squadraCasa": "Capocavallo", "idOspite": "14", "squadraOspite": "Tuoro" },
+  { "giornata": "30", "idCasa": "1", "squadraCasa": "Calzolaro", "idOspite": "15", "squadraOspite": "Ventinella" }
 ]
