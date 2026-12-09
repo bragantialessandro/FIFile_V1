@@ -14,7 +14,7 @@ public class Partita {
     public String squadraCasa;
     public String idOspite;
     public String squadraOspite;
-    public Integer golCasa;
-    public Integer golOspite;
+    public int golCasa;
+    public int golOspite;
     public boolean giocata;
 }
